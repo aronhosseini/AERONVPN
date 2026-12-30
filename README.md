@@ -1,5 +1,5 @@
 # AERON VPN
-Developed by Aron Hosseini. Based on Aethon by hamvex (AGPL-3.0). Modified December 2026. See LICENSE, NOTICE.md and TRADEMARK.md.
+Developed by Aron Hosseini. Modified December 2026. See LICENSE, NOTICE.md and TRADEMARK.md.
 
 ## Build (no local tools needed)
 1. Create a **public** GitHub repository and upload this folder (including `.github`).
