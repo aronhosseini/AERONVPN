@@ -1,0 +1,41 @@
+<resources>
+    <!-- dev.017 CHANGE 1: the header now matches the page background in each theme (it used to be
+         a fixed white strip in dark mode too). Light values here; values-night overrides them. -->
+    <color name="header_background">#EEF1FB</color>
+    <color name="header_foreground">#101426</color>
+    <color name="header_accent">#3B3FE4</color>
+    <color name="blue_950">#101426</color>
+    <color name="blue_900">#1B2040</color>
+    <color name="blue_800">#262A8C</color>
+    <color name="blue_700">#3B3FE4</color>
+    <color name="blue_600">#5458F0</color>
+    <color name="blue_200">#B9D9FF</color>
+    <color name="blue_100">#E9EBFC</color>
+    <color name="blue_50">#F3F8FF</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="background">#EEF1FB</color>
+    <!-- dev.017 CHANGE 1: a shade deliberately distinct from the header/body background so the
+         status bar region stays distinguishable while the header blends into the page. -->
+    <color name="status_bar_scrim">#E8EEF6</color>
+    <color name="text">#101426</color>
+    <color name="muted">#64748B</color>
+    <color name="border">#DCE7F4</color>
+    <color name="green">#14A673</color>
+    <color name="green_soft">#DDF8ED</color>
+    <!-- dev.020 CHANGE 9: the Home TIME value accent (blue-violet family, light theme). Only
+         the numeric TIME value uses this; the TIME label keeps the muted label style. -->
+    <color name="time_accent">#7C6FE8</color>
+    <color name="red">#DC4C64</color>
+    <color name="amber">#F2A53B</color>
+    <color name="hero_start">#262A8C</color>
+    <color name="hero_center">#3B3FE4</color>
+    <color name="hero_end">#6C70FF</color>
+    <color name="on_hero">#FFFFFF</color>
+    <color name="log_surface">#101426</color>
+    <color name="log_text">#E9EBFC</color>
+    <color name="widget_surface">#FFFFFF</color>
+    <color name="widget_border">#DCE7F4</color>
+    <color name="widget_text">#101426</color>
+    <color name="widget_muted">#64748B</color>
+    <color name="widget_accent">#3B3FE4</color>
+</resources>
